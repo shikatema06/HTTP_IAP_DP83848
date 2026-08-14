@@ -1,0 +1,18 @@
+# 构建产物
+build
+mx.scratch
+!.settings
+
+# 二进制 / 编译产物
+*.bin
+*.exe
+*.elf
+*.hex
+*.map
+*.o
+*.lst
+*.pyc
+__pycache__/
+
+# 发布目录（可执行文件）
+scripts/release/
